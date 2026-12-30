@@ -42,3 +42,7 @@ Default interval: 30–120 minutes, with up to 10 attempts per account per UTC d
 Settings: `accounts.json`. Encrypted credentials: `.sessions/`. Logs and scheduling data: `.runtime/`. These are excluded from Git; keep them private.
 
 Steam controls card drops and credited playtime.
+
+## Made with AI
+
+This project was made with AI. Anyone is free to use, modify, improve, and share it under the [MIT License](LICENSE).
