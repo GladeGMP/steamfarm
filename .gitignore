@@ -1,0 +1,35 @@
+node_modules/
+.pnpm-store/
+accounts.json
+*.log
+.env
+.runtime/
+.sessions/
+accounts.json.bak
+
+# Local configuration, credentials, and backups
+.env.*
+!.env.example
+accounts.*.json
+!accounts.example.json
+*.dpapi
+*.pem
+*.key
+*.pfx
+*.p12
+*.zip
+*.bak
+
+# Machine-specific files and private development records
+*.lnk
+.DS_Store
+Thumbs.db
+progress.md
+scripts/achievement-probe.js
+scripts/claim-free-games.js
+lmstudio-status-ui/
+lmstudio-tuning-2026-12-28/
+
+# Generated output
+coverage/
+.nyc_output/

@@ -1,0 +1,41 @@
+{
+  "pollMinutes": 5,
+  "rotationMinutes": 30,
+  "accounts": [
+    {
+      "name": "main",
+      "accountName": "YOUR_STEAM_LOGIN",
+      "enabled": true,
+      "farmCards": true,
+      "idleAppIds": [],
+      "farmBatchSize": 1,
+      "excludeAppIds": [],
+      "invisible": true,
+      "achievements": {
+        "enabled": true,
+        "minMinutes": 30,
+        "maxMinutes": 120,
+        "dailyLimit": 10
+      }
+    },
+    {
+      "name": "second",
+      "accountName": "YOUR_SECOND_STEAM_LOGIN",
+      "enabled": false,
+      "farmCards": false,
+      "idleAppIds": [
+        440,
+        570
+      ],
+      "farmBatchSize": 1,
+      "excludeAppIds": [],
+      "invisible": true,
+      "achievements": {
+        "enabled": true,
+        "minMinutes": 30,
+        "maxMinutes": 120,
+        "dailyLimit": 10
+      }
+    }
+  ]
+}
